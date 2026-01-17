@@ -3,3 +3,4 @@
 - 2026-01-15: update license headers
 - 2026-01-15: configure hardhat network
 - 2026-01-17: add collection config
+- 2026-01-17: add whitelist merkle verification
