@@ -6,3 +6,4 @@
 - 2026-01-17: add whitelist merkle verification
 - 2026-01-19: add events for tracking
 - 2026-01-19: add CI workflow
+- 2026-01-19: update README with setup instructions
