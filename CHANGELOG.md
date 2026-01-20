@@ -7,3 +7,4 @@
 - 2026-01-19: add events for tracking
 - 2026-01-19: add CI workflow
 - 2026-01-19: update README with setup instructions
+- 2026-01-20: fix mint logic edge case
