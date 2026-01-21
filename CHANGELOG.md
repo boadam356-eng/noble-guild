@@ -10,3 +10,4 @@
 - 2026-01-20: fix mint logic edge case
 - 2026-01-21: add tests for the allowlist
 - 2026-01-21: update contract compiler
+- 2026-01-21: fix nonce handling in mint
