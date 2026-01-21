@@ -9,3 +9,4 @@
 - 2026-01-19: update README with setup instructions
 - 2026-01-20: fix mint logic edge case
 - 2026-01-21: add tests for the allowlist
+- 2026-01-21: update contract compiler
